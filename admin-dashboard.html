@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard - Waste Management</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/admin-dashboard.css">
+</head>
+<body>
+
+<header class="sticky-header" id="stickyHeader">
+  <div class="header-left">
+    <span class="header-title">Admin Dashboard</span>
+  </div>
+  <div class="header-right">
+    <div class="header-profile">
+      <div class="header-avatar">A</div>
+      <span class="header-name">Admin</span>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="overlay" id="overlay"></div>
+
+<aside class="sidebar" id="sidebar">
+  <div class="sidebar-header">
+    <a href="index.html" class="logo">
+      <img src="Assets/logo_orange.webp" alt="" class="logo-img">
+    </a>
+    <button class="sidebar-close" id="sidebarClose"><i class="fas fa-times"></i></button>
+  </div>
+  <nav class="sidebar-nav">
+    <div class="nav-item active" data-section="dashboard"><i class="fas fa-th-large"></i> Dashboard</div>
+    <div class="nav-item" data-section="users"><i class="fas fa-users"></i> User Management</div>
+    <div class="nav-item" data-section="areas"><i class="fas fa-map-marked-alt"></i> Service Areas</div>
+    <div class="nav-item" data-section="pickups"><i class="fas fa-truck"></i> Pickups</div>
+    <div class="nav-item" data-section="reports"><i class="fas fa-chart-line"></i> Reports</div>
+    <div class="nav-item" data-section="payments"><i class="fas fa-credit-card"></i> Payments</div>
+    <div class="nav-item" data-section="settings"><i class="fas fa-cog"></i> Settings</div>
+    <div class="nav-item logout" data-section="logout"><i class="fas fa-sign-out-alt"></i> Logout</div>
+  </nav>
+</aside>
+
+<main class="main-content" id="mainContent">
+
+  <section class="section active" id="dashboard">
+    <div class="welcome-banner fade-in">
+      <div class="welcome-text">
+        <h1>Welcome back, Admin</h1>
+        <p>Here's your waste management system overview.</p>
+      </div>
+      <div class="welcome-icon"><i class="fas fa-user-shield"></i></div>
+    </div>
+
+    <div class="stats-grid">
+      <div class="stat-card fade-in">
+        <div class="stat-icon"><i class="fas fa-users"></i></div>
+        <div class="stat-info">
+          <h3 class="stat-number" data-target="1284" data-suffix="">0</h3>
+          <p>Total Users</p>
+        </div>
+      </div>
+      <div class="stat-card fade-in">
+        <div class="stat-icon"><i class="fas fa-truck"></i></div>
+        <div class="stat-info">
+          <h3 class="stat-number" data-target="367" data-suffix="">0</h3>
+          <p>Active Pickups</p>
+        </div>
+      </div>
+      <div class="stat-card fade-in">
+        <div class="stat-icon"><i class="fas fa-dollar-sign"></i></div>
+        <div class="stat-info">
+          <h3 class="stat-number" data-target="84250" data-suffix="">0</h3>
+          <p>Revenue</p>
+        </div>
+      </div>
+      <div class="stat-card fade-in">
+        <div class="stat-icon"><i class="fas fa-map-marker-alt"></i></div>
+        <div class="stat-info">
+          <h3 class="stat-number" data-target="24" data-suffix="">0</h3>
+          <p>Service Areas</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="card fade-in">
+      <div class="section-header">
+        <h2>User Management</h2>
+        <span class="view-all">Manage Users <i class="fas fa-arrow-right"></i></span>
+      </div>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Email</th>
+              <th>Area</th>
+              <th>Plan</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>John Smith</td>
+              <td>john@example.com</td>
+              <td>Zone A</td>
+              <td><span class="badge badge-primary">Premium</span></td>
+              <td><span class="badge badge-success">Active</span></td>
+            </tr>
+            <tr>
+              <td>Emma Wilson</td>
+              <td>emma@example.com</td>
+              <td>Zone B</td>
+              <td><span class="badge badge-info">Basic</span></td>
+              <td><span class="badge badge-success">Active</span></td>
+            </tr>
+            <tr>
+              <td>Michael Brown</td>
+              <td>michael@example.com</td>
+              <td>Zone A</td>
+              <td><span class="badge badge-primary">Premium</span></td>
+              <td><span class="badge badge-warning">Suspended</span></td>
+            </tr>
+            <tr>
+              <td>Sarah Davis</td>
+              <td>sarah@example.com</td>
+              <td>Zone C</td>
+              <td><span class="badge badge-info">Basic</span></td>
+              <td><span class="badge badge-success">Active</span></td>
+            </tr>
+            <tr>
+              <td>James Miller</td>
+              <td>james@example.com</td>
+              <td>Zone B</td>
+              <td><span class="badge badge-primary">Premium</span></td>
+              <td><span class="badge badge-success">Active</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="card fade-in">
+      <div class="section-header">
+        <h2>Recent Pickups</h2>
+        <span class="view-all">View All <i class="fas fa-arrow-right"></i></span>
+      </div>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>User</th>
+              <th>Type</th>
+              <th>Area</th>
+              <th>Date</th>
+              <th>Driver</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>John Smith</td>
+              <td>General Waste</td>
+              <td>Zone A</td>
+              <td>Jun 28, 2026</td>
+              <td>Mark D.</td>
+              <td><span class="badge badge-success">Completed</span></td>
+            </tr>
+            <tr>
+              <td>Emma Wilson</td>
+              <td>Recyclables</td>
+              <td>Zone B</td>
+              <td>Jun 28, 2026</td>
+              <td>Sarah K.</td>
+              <td><span class="badge badge-success">Completed</span></td>
+            </tr>
+            <tr>
+              <td>Sarah Davis</td>
+              <td>Organic Waste</td>
+              <td>Zone C</td>
+              <td>Jun 27, 2026</td>
+              <td>James P.</td>
+              <td><span class="badge badge-warning">In Progress</span></td>
+            </tr>
+            <tr>
+              <td>James Miller</td>
+              <td>E-Waste</td>
+              <td>Zone B</td>
+              <td>Jun 27, 2026</td>
+              <td>Lisa M.</td>
+              <td><span class="badge badge-primary">Scheduled</span></td>
+            </tr>
+            <tr>
+              <td>Michael Brown</td>
+              <td>Bulk Waste</td>
+              <td>Zone A</td>
+              <td>Jun 26, 2026</td>
+              <td>Tom R.</td>
+              <td><span class="badge badge-danger">Cancelled</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="card fade-in">
+      <div class="section-header">
+        <h2>Revenue Overview</h2>
+        <span class="view-all">Full Report <i class="fas fa-chart-line"></i></span>
+      </div>
+      <div class="chart-container" id="revenueChart">
+        <div class="chart-bar-group">
+          <span class="chart-bar-value">$8.2k</span>
+          <div class="chart-bar" style="height: 60%;"></div>
+          <span class="chart-bar-label">Jan</span>
+        </div>
+        <div class="chart-bar-group">
+          <span class="chart-bar-value">$9.1k</span>
+          <div class="chart-bar" style="height: 65%;"></div>
+          <span class="chart-bar-label">Feb</span>
+        </div>
+        <div class="chart-bar-group">
+          <span class="chart-bar-value">$10.3k</span>
+          <div class="chart-bar" style="height: 72%;"></div>
+          <span class="chart-bar-label">Mar</span>
+        </div>
+        <div class="chart-bar-group">
+          <span class="chart-bar-value">$12.8k</span>
+          <div class="chart-bar" style="height: 85%;"></div>
+          <span class="chart-bar-label">Apr</span>
+        </div>
+        <div class="chart-bar-group">
+          <span class="chart-bar-value">$14.2k</span>
+          <div class="chart-bar" style="height: 92%;"></div>
+          <span class="chart-bar-label">May</span>
+        </div>
+        <div class="chart-bar-group">
+          <span class="chart-bar-value">$15.6k</span>
+          <div class="chart-bar" style="height: 100%;"></div>
+          <span class="chart-bar-label">Jun</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="card fade-in">
+      <div class="section-header">
+        <h2>Service Area Map</h2>
+        <span class="view-all">Expand <i class="fas fa-expand"></i></span>
+      </div>
+      <div class="map-placeholder">
+        <div class="map-grid"></div>
+        <i class="fas fa-map"></i>
+        <p>Interactive Service Area Map</p>
+        <span style="font-size: 12px; color: var(--text-light);">24 Zones · 1284 Active Users</span>
+      </div>
+    </div>
+
+    <div class="card fade-in">
+      <div class="section-header">
+        <h2>Quick Actions</h2>
+      </div>
+      <div class="services-grid">
+        <div class="quick-action"><i class="fas fa-user-plus"></i><span>Add User</span></div>
+        <div class="quick-action"><i class="fas fa-route"></i><span>Manage Routes</span></div>
+        <div class="quick-action"><i class="fas fa-file-pdf"></i><span>Generate Report</span></div>
+        <div class="quick-action"><i class="fas fa-users-cog"></i><span>Assign Drivers</span></div>
+        <div class="quick-action"><i class="fas fa-broadcast-tower"></i><span>Send Alert</span></div>
+        <div class="quick-action"><i class="fas fa-cog"></i><span>System Config</span></div>
+      </div>
+    </div>
+
+    <div class="card fade-in">
+      <div class="section-header">
+        <h2>Recent Activity</h2>
+        <span class="view-all">View All <i class="fas fa-arrow-right"></i></span>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <h4>New User Registered</h4>
+          <p>Emily Clark signed up for Premium plan in Zone A.</p>
+          <span>30 minutes ago</span>
+        </div>
+        <div class="timeline-item">
+          <h4>Pickup Completed</h4>
+          <p>Zone B general waste route completed by Sarah K.</p>
+          <span>1 hour ago</span>
+        </div>
+        <div class="timeline-item">
+          <h4>Payment Processed</h4>
+          <p>Monthly payments for 48 users processed successfully.</p>
+          <span>3 hours ago</span>
+        </div>
+        <div class="timeline-item">
+          <h4>Route Optimized</h4>
+          <p>Zone C route optimized for better efficiency.</p>
+          <span>6 hours ago</span>
+        </div>
+        <div class="timeline-item">
+          <h4>Service Alert</h4>
+          <p>Delayed pickup notifications sent to Zone A users.</p>
+          <span>1 day ago</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="users">
+    <div class="section-header">
+      <h2>User Management</h2>
+      <span class="view-all"><i class="fas fa-download"></i> Export</span>
+    </div>
+    <div class="card fade-in">
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Name</th>
+              <th>Email</th>
+              <th>Plan</th>
+              <th>Zone</th>
+              <th>Status</th>
+              <th>Joined</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>#U1001</td><td>John Smith</td><td>john@example.com</td><td><span class="badge badge-primary">Premium</span></td><td>Zone A</td><td><span class="badge badge-success">Active</span></td><td>Jan 2024</td></tr>
+            <tr><td>#U1002</td><td>Emma Wilson</td><td>emma@example.com</td><td><span class="badge badge-info">Basic</span></td><td>Zone B</td><td><span class="badge badge-success">Active</span></td><td>Mar 2024</td></tr>
+            <tr><td>#U1003</td><td>Michael Brown</td><td>michael@example.com</td><td><span class="badge badge-primary">Premium</span></td><td>Zone A</td><td><span class="badge badge-warning">Suspended</span></td><td>Feb 2024</td></tr>
+            <tr><td>#U1004</td><td>Sarah Davis</td><td>sarah@example.com</td><td><span class="badge badge-info">Basic</span></td><td>Zone C</td><td><span class="badge badge-success">Active</span></td><td>Jun 2024</td></tr>
+            <tr><td>#U1005</td><td>James Miller</td><td>james@example.com</td><td><span class="badge badge-primary">Premium</span></td><td>Zone B</td><td><span class="badge badge-success">Active</span></td><td>Apr 2024</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="areas">
+    <div class="section-header">
+      <h2>Service Areas</h2>
+    </div>
+    <div class="card fade-in" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px;">
+      <div class="stat-card" style="margin: 0;">
+        <div class="stat-icon"><i class="fas fa-map-pin"></i></div>
+        <div class="stat-info">
+          <h3>Zone A</h3>
+          <p>420 users · 8 drivers</p>
+        </div>
+      </div>
+      <div class="stat-card" style="margin: 0;">
+        <div class="stat-icon"><i class="fas fa-map-pin"></i></div>
+        <div class="stat-info">
+          <h3>Zone B</h3>
+          <p>385 users · 6 drivers</p>
+        </div>
+      </div>
+      <div class="stat-card" style="margin: 0;">
+        <div class="stat-icon"><i class="fas fa-map-pin"></i></div>
+        <div class="stat-info">
+          <h3>Zone C</h3>
+          <p>310 users · 5 drivers</p>
+        </div>
+      </div>
+      <div class="stat-card" style="margin: 0;">
+        <div class="stat-icon"><i class="fas fa-map-pin"></i></div>
+        <div class="stat-info">
+          <h3>Zone D</h3>
+          <p>169 users · 3 drivers</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="pickups">
+    <div class="section-header">
+      <h2>Pickups Management</h2>
+    </div>
+    <div class="card fade-in">
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr><th>Pickup ID</th><th>User</th><th>Type</th><th>Date</th><th>Driver</th><th>Status</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>#P5642</td><td>John Smith</td><td>General</td><td>Jun 28</td><td>Mark D.</td><td><span class="badge badge-success">Completed</span></td></tr>
+            <tr><td>#P5643</td><td>Emma Wilson</td><td>Recyclables</td><td>Jun 28</td><td>Sarah K.</td><td><span class="badge badge-success">Completed</span></td></tr>
+            <tr><td>#P5644</td><td>Sarah Davis</td><td>Organic</td><td>Jun 27</td><td>James P.</td><td><span class="badge badge-warning">In Progress</span></td></tr>
+            <tr><td>#P5645</td><td>James Miller</td><td>E-Waste</td><td>Jun 27</td><td>Lisa M.</td><td><span class="badge badge-primary">Scheduled</span></td></tr>
+            <tr><td>#P5646</td><td>Michael Brown</td><td>Bulk</td><td>Jun 26</td><td>Tom R.</td><td><span class="badge badge-danger">Cancelled</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="reports">
+    <div class="section-header">
+      <h2>Reports</h2>
+    </div>
+
+    <div class="stats-grid" style="margin-bottom:20px;">
+      <div class="stat-card fade-in">
+        <div class="stat-icon"><i class="fas fa-truck"></i></div>
+        <div class="stat-info">
+          <h3>367</h3>
+          <p>Total Pickups This Month</p>
+        </div>
+      </div>
+      <div class="stat-card fade-in">
+        <div class="stat-icon"><i class="fas fa-dollar-sign"></i></div>
+        <div class="stat-info">
+          <h3>$8,420</h3>
+          <p>Monthly Revenue</p>
+        </div>
+      </div>
+      <div class="stat-card fade-in">
+        <div class="stat-icon"><i class="fas fa-users"></i></div>
+        <div class="stat-info">
+          <h3>1,284</h3>
+          <p>Active Users</p>
+        </div>
+      </div>
+      <div class="stat-card fade-in">
+        <div class="stat-icon"><i class="fas fa-recycle"></i></div>
+        <div class="stat-info">
+          <h3>12.4T</h3>
+          <p>Waste Recycled</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="card fade-in">
+      <div class="section-header">
+        <h2>Monthly Report Summary</h2>
+        <span class="view-all">Download <i class="fas fa-download"></i></span>
+      </div>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr><th>Month</th><th>Pickups</th><th>Revenue</th><th>New Users</th><th>Recycled (kg)</th><th>Performance</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Jun 2026</td><td>367</td><td>$8,420</td><td>124</td><td>12,400</td><td><span class="badge badge-success">Excellent</span></td></tr>
+            <tr><td>May 2026</td><td>342</td><td>$7,850</td><td>98</td><td>11,200</td><td><span class="badge badge-success">Excellent</span></td></tr>
+            <tr><td>Apr 2026</td><td>318</td><td>$7,200</td><td>87</td><td>10,800</td><td><span class="badge badge-success">Good</span></td></tr>
+            <tr><td>Mar 2026</td><td>295</td><td>$6,750</td><td>76</td><td>9,500</td><td><span class="badge badge-primary">Average</span></td></tr>
+            <tr><td>Feb 2026</td><td>280</td><td>$6,100</td><td>65</td><td>8,900</td><td><span class="badge badge-primary">Average</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="card fade-in">
+      <div class="section-header">
+        <h2>Report Actions</h2>
+      </div>
+      <div class="quick-actions-grid">
+        <div class="quick-action"><i class="fas fa-file-pdf"></i><span>Download PDF</span></div>
+        <div class="quick-action"><i class="fas fa-file-excel"></i><span>Export Excel</span></div>
+        <div class="quick-action"><i class="fas fa-chart-line"></i><span>Trend Analysis</span></div>
+        <div class="quick-action"><i class="fas fa-print"></i><span>Print Report</span></div>
+        <div class="quick-action"><i class="fas fa-envelope"></i><span>Email Report</span></div>
+        <div class="quick-action"><i class="fas fa-calendar-alt"></i><span>Schedule Report</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="payments">
+    <div class="section-header">
+      <h2>Payment Transactions</h2>
+    </div>
+    <div class="card fade-in">
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr><th>Transaction</th><th>User</th><th>Amount</th><th>Method</th><th>Date</th><th>Status</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>#TXN-8923</td><td>John Smith</td><td>$24.50</td><td>Credit Card</td><td>Jun 1</td><td><span class="badge badge-success">Paid</span></td></tr>
+            <tr><td>#TXN-8924</td><td>Emma Wilson</td><td>$14.00</td><td>PayPal</td><td>Jun 1</td><td><span class="badge badge-success">Paid</span></td></tr>
+            <tr><td>#TXN-8925</td><td>Sarah Davis</td><td>$14.00</td><td>Bank Transfer</td><td>Jun 1</td><td><span class="badge badge-success">Paid</span></td></tr>
+            <tr><td>#TXN-8926</td><td>Michael Brown</td><td>$24.50</td><td>Credit Card</td><td>May 31</td><td><span class="badge badge-warning">Pending</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="settings">
+    <div class="section-header">
+      <h2>System Settings</h2>
+    </div>
+
+    <div class="card fade-in">
+      <div class="settings-grid">
+
+        <div class="settings-group">
+          <h3><i class="fas fa-globe" style="color:var(--primary);margin-right:8px;"></i> General Settings</h3>
+          <div style="display:grid;gap:14px;max-width:420px;">
+            <div>
+              <label style="font-size:13px;font-weight:600;display:block;margin-bottom:4px;">System Name</label>
+              <input type="text" class="settings-input" value="EcoWaste Management">
+            </div>
+            <div>
+              <label style="font-size:13px;font-weight:600;display:block;margin-bottom:4px;">Support Email</label>
+              <input type="email" class="settings-input" value="support@ecowaste.com">
+            </div>
+            <div>
+              <label style="font-size:13px;font-weight:600;display:block;margin-bottom:4px;">Support Phone</label>
+              <input type="tel" class="settings-input" value="0427-222333">
+            </div>
+            <div>
+              <label style="font-size:13px;font-weight:600;display:block;margin-bottom:4px;">Default Language</label>
+              <select class="settings-select">
+                <option>English</option>
+                <option>Tamil</option>
+                <option>Hindi</option>
+              </select>
+            </div>
+            <div style="display:flex;gap:10px;margin-top:4px;">
+              <button class="btn-settings btn-settings-primary">Save Settings</button>
+              <button class="btn-settings btn-settings-secondary">Reset</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="settings-group">
+          <h3><i class="fas fa-bell" style="color:var(--primary);margin-right:8px;"></i> Notification Templates</h3>
+          <div class="setting-row">
+            <div class="setting-row-info">
+              <h4>Pickup Reminder</h4>
+              <p>Send reminder 24 hours before scheduled pickup</p>
+            </div>
+            <label class="toggle-switch">
+              <input type="checkbox" checked>
+              <span class="toggle-slider"></span>
+            </label>
+          </div>
+          <div class="setting-row">
+            <div class="setting-row-info">
+              <h4>Payment Confirmation</h4>
+              <p>Notify users after successful payment</p>
+            </div>
+            <label class="toggle-switch">
+              <input type="checkbox" checked>
+              <span class="toggle-slider"></span>
+            </label>
+          </div>
+          <div class="setting-row">
+            <div class="setting-row-info">
+              <h4>Driver Assignment Alert</h4>
+              <p>Alert user when driver is assigned</p>
+            </div>
+            <label class="toggle-switch">
+              <input type="checkbox" checked>
+              <span class="toggle-slider"></span>
+            </label>
+          </div>
+          <div class="setting-row">
+            <div class="setting-row-info">
+              <h4>Weekly Digest</h4>
+              <p>Send weekly recycling impact summary</p>
+            </div>
+            <label class="toggle-switch">
+              <input type="checkbox">
+              <span class="toggle-slider"></span>
+            </label>
+          </div>
+        </div>
+
+        <div class="settings-group">
+          <h3><i class="fas fa-truck" style="color:var(--primary);margin-right:8px;"></i> Driver & Scheduling</h3>
+          <div style="display:grid;gap:14px;max-width:420px;">
+            <div>
+              <label style="font-size:13px;font-weight:600;display:block;margin-bottom:4px;">Max Pickups Per Driver Per Day</label>
+              <select class="settings-select">
+                <option>10</option>
+                <option selected>15</option>
+                <option>20</option>
+                <option>25</option>
+              </select>
+            </div>
+            <div>
+              <label style="font-size:13px;font-weight:600;display:block;margin-bottom:4px;">Default Pickup Window (hours)</label>
+              <select class="settings-select">
+                <option>2</option>
+                <option selected>4</option>
+                <option>6</option>
+                <option>8</option>
+              </select>
+            </div>
+            <div>
+              <label style="font-size:13px;font-weight:600;display:block;margin-bottom:4px;">Operating Days</label>
+              <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:6px;">
+                <label class="toggle-switch" style="width:auto;height:auto;display:flex;align-items:center;gap:6px;font-size:12px;">
+                  <input type="checkbox" checked><span class="toggle-slider" style="position:relative;width:32px;height:18px;display:inline-block;flex-shrink:0;"></span> Mon
+                </label>
+                <label class="toggle-switch" style="width:auto;height:auto;display:flex;align-items:center;gap:6px;font-size:12px;">
+                  <input type="checkbox" checked><span class="toggle-slider" style="position:relative;width:32px;height:18px;display:inline-block;flex-shrink:0;"></span> Tue
+                </label>
+                <label class="toggle-switch" style="width:auto;height:auto;display:flex;align-items:center;gap:6px;font-size:12px;">
+                  <input type="checkbox" checked><span class="toggle-slider" style="position:relative;width:32px;height:18px;display:inline-block;flex-shrink:0;"></span> Wed
+                </label>
+                <label class="toggle-switch" style="width:auto;height:auto;display:flex;align-items:center;gap:6px;font-size:12px;">
+                  <input type="checkbox" checked><span class="toggle-slider" style="position:relative;width:32px;height:18px;display:inline-block;flex-shrink:0;"></span> Thu
+                </label>
+                <label class="toggle-switch" style="width:auto;height:auto;display:flex;align-items:center;gap:6px;font-size:12px;">
+                  <input type="checkbox" checked><span class="toggle-slider" style="position:relative;width:32px;height:18px;display:inline-block;flex-shrink:0;"></span> Fri
+                </label>
+                <label class="toggle-switch" style="width:auto;height:auto;display:flex;align-items:center;gap:6px;font-size:12px;">
+                  <input type="checkbox"><span class="toggle-slider" style="position:relative;width:32px;height:18px;display:inline-block;flex-shrink:0;"></span> Sat
+                </label>
+                <label class="toggle-switch" style="width:auto;height:auto;display:flex;align-items:center;gap:6px;font-size:12px;">
+                  <input type="checkbox"><span class="toggle-slider" style="position:relative;width:32px;height:18px;display:inline-block;flex-shrink:0;"></span> Sun
+                </label>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="settings-group">
+          <h3><i class="fas fa-shield-alt" style="color:var(--primary);margin-right:8px;"></i> Security & Access</h3>
+          <div class="setting-row">
+            <div class="setting-row-info">
+              <h4>Two-Factor Authentication</h4>
+              <p>Require 2FA for all admin accounts</p>
+            </div>
+            <label class="toggle-switch">
+              <input type="checkbox" checked>
+              <span class="toggle-slider"></span>
+            </label>
+          </div>
+          <div class="setting-row">
+            <div class="setting-row-info">
+              <h4>Session Timeout (minutes)</h4>
+              <p>Auto-logout after inactivity</p>
+            </div>
+            <select class="settings-select" style="width:auto;min-width:100px;">
+              <option>15</option>
+              <option selected>30</option>
+              <option>60</option>
+              <option>120</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="settings-group" style="border-bottom:none;margin-bottom:0;padding-bottom:0;">
+          <h3><i class="fas fa-database" style="color:var(--primary);margin-right:8px;"></i> Data Management</h3>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;">
+            <button class="btn-settings btn-settings-secondary"><i class="fas fa-download"></i> Backup Database</button>
+            <button class="btn-settings btn-settings-secondary"><i class="fas fa-upload"></i> Restore Backup</button>
+            <button class="btn-settings btn-settings-danger"><i class="fas fa-trash-alt"></i> Clear Logs</button>
+          </div>
+          <p style="font-size:12px;color:var(--text-light);margin-top:12px;">Last backup: Jun 29, 2026 03:00 AM. Automatic backups run daily at 3:00 AM.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<script src="js/admin-dashboard.js"></script>
+</body>
+</html>

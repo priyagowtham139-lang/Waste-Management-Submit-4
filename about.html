@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us – EcoWaste Management</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/shared.css">
+  <link rel="stylesheet" href="css/about.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="header-inner">
+        <a href="index.html" class="logo">
+          <img src="Assets/logo_orange.webp" alt="" class="logo-img">
+        </a>
+    <nav class="nav">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link active">About</a>
+      <a href="services.html" class="nav-link">Services</a>
+      <a href="blog.html" class="nav-link">Blog</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+    <div class="nav-buttons">
+      <a href="login.html" class="btn-login">Login</a>
+      <a href="signup.html" class="btn-signup">Sign Up</a>
+    </div>
+    <div class="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu-overlay"></div>
+<div class="mobile-menu">
+  <button class="mobile-close"><i class="fas fa-times"></i></button>
+  <a href="index.html" class="mobile-nav-link">Home</a>
+  <a href="about.html" class="mobile-nav-link">About</a>
+  <a href="services.html" class="mobile-nav-link">Services</a>
+  <a href="blog.html" class="mobile-nav-link">Blog</a>
+  <a href="contact.html" class="mobile-nav-link">Contact</a>
+  <div class="mobile-menu-buttons">
+    <a href="login.html" class="btn btn-primary">Login</a>
+    <a href="signup.html" class="btn btn-outline">Sign Up</a>
+  </div>
+</div>
+
+<main>
+
+  <section class="page-hero about-hero">
+    <div class="page-hero-bg"></div>
+    <div class="page-hero-overlay"></div>
+    <div class="page-hero-content fade-in visible">
+      <span class="section-tag" style="background:rgba(255,255,255,0.15);color:#fff;">About Stackly</span>
+      <h1>About <span class="text-accent">Stackly</span></h1>
+      <p class="hero-desc">Empowering communities and businesses to embrace sustainable waste practices through innovation, integrity, and environmental stewardship.</p>
+      <div class="hero-highlights">
+        <div class="hero-highlight-item">
+          <i class="fas fa-seedling"></i>
+          <div>
+            <h4>Our Mission</h4>
+            <p>To transform waste into resources through innovative, sustainable solutions that protect our planet for future generations.</p>
+          </div>
+        </div>
+        <div class="hero-highlight-item">
+          <i class="fas fa-eye"></i>
+          <div>
+            <h4>Our Vision</h4>
+            <p>A world where every material is reused, recycled, or regenerated — creating a truly circular economy with zero waste to landfill.</p>
+          </div>
+        </div>
+      </div>
+      <div class="hero-stats-row">
+        <div class="hero-stat-item">
+          <span class="hero-stat-number">12+</span>
+          <span class="hero-stat-label">Years Experience</span>
+        </div>
+        <div class="hero-stat-item">
+          <span class="hero-stat-number">500K+</span>
+          <span class="hero-stat-label">Tons Recycled</span>
+        </div>
+        <div class="hero-stat-item">
+          <span class="hero-stat-number">15K+</span>
+          <span class="hero-stat-label">Happy Clients</span>
+        </div>
+      </div>
+      <div class="breadcrumb">
+        
+      
+       
+      </div>
+    </div>
+    
+  </section>
+
+  <section class="journey-section section-padding" id="journey">
+    <div class="container">
+      <div class="section-header fade-in visible">
+        <span class="section-tag">Our Journey</span>
+        <h2>The <span class="text-accent">EcoWaste</span> Timeline</h2>
+        <p>Six defining milestones that shaped our mission to build a cleaner, greener world.</p>
+      </div>
+
+      <div class="journey-progress">
+        <div class="journey-progress-track">
+          <div class="journey-progress-fill" id="journeyProgressFill"></div>
+        </div>
+        <div class="journey-progress-labels" id="journeyLabels">
+          <span class="j-label active" data-index="0">2014</span>
+          <span class="j-label" data-index="1">2016</span>
+          <span class="j-label" data-index="2">2019</span>
+          <span class="j-label" data-index="3">2021</span>
+          <span class="j-label" data-index="4">2024</span>
+          <span class="j-label" data-index="5">2026</span>
+        </div>
+      </div>
+
+      <div class="journey-slider-wrapper">
+        <button class="journey-arrow journey-arrow-left" id="journeyPrev" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+        <div class="journey-track-horizontal" id="journeyTrack">
+          <div class="journey-card-h journey-card-image" data-index="0">
+            <div class="j-card-img-wrap">
+              <img src="Assets/founded.webp" alt="Founded in 2014" class="j-card-img">
+            </div>
+            <div class="j-card-content">
+              <div class="j-year-badge">2014</div>
+              <h4>Founded</h4>
+              <p>EcoWaste was born in a small garage with one truck and a bold vision to revolutionize waste management through sustainable practices.</p>
+            </div>
+          </div>
+          <div class="journey-card-h journey-card-image" data-index="1">
+            <div class="j-card-img-wrap">
+              <img src="Assets/first_facility.webp" alt="First Facility in 2016" class="j-card-img">
+            </div>
+            <div class="j-card-content">
+              <div class="j-year-badge">2016</div>
+              <h4>First Facility</h4>
+              <p>Opened our first recycling facility capable of processing 200 tons of material daily, setting new standards for local waste recovery.</p>
+            </div>
+          </div>
+          <div class="journey-card-h journey-card-image" data-index="2">
+            <div class="j-card-img-wrap">
+              <img src="Assets/10clients.webp" alt="10K Clients in 2019" class="j-card-img">
+            </div>
+            <div class="j-card-content">
+              <div class="j-year-badge">2019</div>
+              <h4>10K Clients</h4>
+              <p>Reached the milestone of 10,000 active clients across residential, commercial, and industrial sectors — a testament to trust and quality.</p>
+            </div>
+          </div>
+          <div class="journey-card-h journey-card-image" data-index="3">
+            <div class="j-card-img-wrap">
+              <img src="Assets/Recycling_Milestone.webp" alt="Recycling Milestone" class="j-card-img">
+            </div>
+            <div class="j-card-content">
+              <div class="j-year-badge">2021</div>
+              <h4>Recycling Milestone</h4>
+              <p>Surpassed 250,000 tons of waste diverted from landfills, achieving a 92% recovery rate through advanced sorting technology.</p>
+            </div>
+          </div>
+          <div class="journey-card-h journey-card-image" data-index="4">
+            <div class="j-card-img-wrap">
+              <img src="Assets/New_tech.webp" alt="Smart Tech Launch in 2024" class="j-card-img">
+            </div>
+            <div class="j-card-content">
+              <div class="j-year-badge">2024</div>
+              <h4>Smart Tech Launch</h4>
+              <p>Launched AI-powered sorting robots, IoT smart bins, and a real-time analytics platform, boosting efficiency by 180% across operations.</p>
+            </div>
+          </div>
+          <div class="journey-card-h journey-card-image" data-index="5">
+            <div class="j-card-img-wrap">
+              <img src="Assets/Future.webp" alt="Future Vision in 2026" class="j-card-img">
+            </div>
+            <div class="j-card-content">
+              <div class="j-year-badge">2026</div>
+              <h4>Future Vision</h4>
+              <p>Expanding globally with zero-waste city partnerships, carbon-negative operations, and a mission to inspire one million green actions.</p>
+            </div>
+          </div>
+        </div>
+        <button class="journey-arrow journey-arrow-right" id="journeyNext" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+      </div>
+
+      <div class="journey-dots" id="journeyDots">
+        <span class="j-dot active" data-index="0"></span>
+        <span class="j-dot" data-index="1"></span>
+        <span class="j-dot" data-index="2"></span>
+        <span class="j-dot" data-index="3"></span>
+        <span class="j-dot" data-index="4"></span>
+        <span class="j-dot" data-index="5"></span>
+      </div>
+    </div>
+  </section>
+
+  <section class="values-section section-padding" id="values">
+    <div class="container">
+      <div class="section-header fade-in visible">
+        <span class="section-tag">Core Values</span>
+        <h2>What <span class="text-accent">Drives</span> Us</h2>
+        <p>Six principles that form the foundation of everything we do at EcoWaste.</p>
+      </div>
+      <div class="values-grid-diamond">
+        <div class="value-diamond fade-in-scale delay-1 visible">
+          <div class="diamond-inner">
+            <div class="diamond-icon"><i class="fas fa-seedling"></i></div>
+            <h4>Sustainability</h4>
+            <p>Every action we take is measured by its positive impact on the planet and future generations.</p>
+          </div>
+        </div>
+        <div class="value-diamond fade-in-scale delay-2 visible">
+          <div class="diamond-inner">
+            <div class="diamond-icon"><i class="fas fa-lightbulb"></i></div>
+            <h4>Innovation</h4>
+            <p>We constantly push boundaries with cutting-edge technology to solve tomorrow's waste challenges.</p>
+          </div>
+        </div>
+        <div class="value-diamond fade-in-scale delay-3 visible">
+          <div class="diamond-inner">
+            <div class="diamond-icon"><i class="fas fa-handshake"></i></div>
+            <h4>Integrity</h4>
+            <p>Transparency, honesty, and ethical practices guide every decision and relationship we build.</p>
+          </div>
+        </div>
+        <div class="value-diamond fade-in-scale delay-4 visible">
+          <div class="diamond-inner">
+            <div class="diamond-icon"><i class="fas fa-people-group"></i></div>
+            <h4>Community</h4>
+            <p>We invest in local communities through education, partnerships, and accessible green initiatives.</p>
+          </div>
+        </div>
+        <div class="value-diamond fade-in-scale delay-5 visible">
+          <div class="diamond-inner">
+            <div class="diamond-icon"><i class="fas fa-medal"></i></div>
+            <h4>Excellence</h4>
+            <p>We hold ourselves to the highest standards of quality, safety, and service delivery.</p>
+          </div>
+        </div>
+        <div class="value-diamond fade-in-scale delay-6 visible">
+          <div class="diamond-inner">
+            <div class="diamond-icon"><i class="fas fa-shield-halved"></i></div>
+            <h4>Safety</h4>
+            <p>The well-being of our team, clients, and the environment is our top priority in every operation.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="team-about-section section-padding" id="team-about">
+    <div class="container">
+      <div class="section-header fade-in visible">
+        <span class="section-tag">Meet The Team</span>
+        <h2>Behind <span class="text-accent">EcoWaste</span></h2>
+        <p>Passionate leaders driving sustainable change through expertise and dedication.</p>
+      </div>
+      <div class="team-about-grid">
+        <div class="team-member-card fade-in-scale delay-1 visible">
+          <div class="member-avatar-wrap">
+            <div class="member-avatar" style="overflow:hidden;">
+              <img src="Assets/Abt-1.webp" alt="Advik Vivaan" style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+            </div>
+            <div class="member-social">
+              <a href="404.html" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+              <a href="404.html" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+              <a href="404.html" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            </div>
+          </div>
+          <div class="member-info">
+            <h3>Advik Vivaan</h3>
+            <span class="member-role">CEO & Founder</span>
+            <p>Visionary leader with 18+ years in environmental science, driving EcoWaste's mission to transform waste into opportunity.</p>
+          </div>
+        </div>
+        <div class="team-member-card fade-in-scale delay-2 visible">
+          <div class="member-avatar-wrap">
+            <div class="member-avatar" style="overflow:hidden;">
+              <img src="Assets/Abt-2.webp" alt="Kabir Reyansh" style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+            </div>
+            <div class="member-social">
+              <a href="404.html" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+              <a href="404.html" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+              <a href="404.html" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            </div>
+          </div>
+          <div class="member-info">
+            <h3>Kabir Reyansh</h3>
+            <span class="member-role">COO</span>
+            <p>Operations expert scaling sustainable solutions across 500+ cities with a focus on efficiency and customer delight.</p>
+          </div>
+        </div>
+        <div class="team-member-card fade-in-scale delay-3 visible">
+          <div class="member-avatar-wrap">
+            <div class="member-avatar" style="overflow:hidden;">
+              <img src="Assets/Abt-3.webp" alt="Dr. Ishita Pari" style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+            </div>
+            <div class="member-social">
+              <a href="404.html" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+              <a href="404.html" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+              <a href="404.html" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            </div>
+          </div>
+          <div class="member-info">
+            <h3>Dr. Ishita Pari</h3>
+            <span class="member-role">Head of R&D</span>
+            <p>Leading innovation in waste-to-energy conversion, advanced recycling tech, and circular economy research.</p>
+          </div>
+        </div>
+        <div class="team-member-card fade-in-scale delay-4 visible">
+          <div class="member-avatar-wrap">
+            <div class="member-avatar" style="overflow:hidden;">
+              <img src="Assets/Abt_4.webp" alt="Anvika Saanvi" style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+            </div>
+            <div class="member-social">
+              <a href="404.html" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+              <a href="404.html" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+              <a href="404.html" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            </div>
+          </div>
+          <div class="member-info">
+            <h3>Anvika Saanvi</h3>
+            <span class="member-role">Director of Operations</span>
+            <p>Ensuring seamless service delivery for 15,000+ clients with a commitment to reliability and continuous improvement.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="impact-section section-padding" id="impact">
+    <div class="container">
+      <div class="section-header fade-in visible">
+        <span class="section-tag">Our Impact</span>
+        <h2>By the <span class="text-accent">Numbers</span></h2>
+        <p>Our commitment to sustainability measured in real, meaningful results.</p>
+      </div>
+      <div class="impact-grid fade-in visible">
+        <div class="impact-item">
+          <div class="impact-icon"><i class="fas fa-calendar-check"></i></div>
+          <span class="counter-number impact-number" data-target="10">0</span>
+          <span class="impact-label">Years of Service</span>
+        </div>
+        <div class="impact-item">
+          <div class="impact-icon"><i class="fas fa-weight-scale"></i></div>
+          <span class="counter-number impact-number" data-target="500000">0</span>
+          <span class="impact-label">Tons Recycled</span>
+        </div>
+        <div class="impact-item">
+          <div class="impact-icon"><i class="fas fa-building"></i></div>
+          <span class="counter-number impact-number" data-target="15000">0</span>
+          <span class="impact-label">Clients Served</span>
+        </div>
+        <div class="impact-item">
+          <div class="impact-icon"><i class="fas fa-face-smile"></i></div>
+          <span class="counter-number impact-number" data-target="98">0</span>
+          <span class="impact-label">Satisfaction %</span>
+        </div>
+      </div>
+      <div class="impact-cta fade-in-scale visible">
+        <h3>Ready to Be Part of the Change?</h3>
+        <p>Join thousands of businesses and households making a difference every day.</p>
+        <a href="signup.html" class="btn btn-primary btn-lg"><i class="fas fa-rocket"></i> Join Our Mission</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <svg class="footer-wave" viewBox="0 0 1440 60" preserveAspectRatio="none">
+    <path class="wave-fill" d="M0,30 C360,60 720,0 1440,30 L1440,60 L0,60 Z"/>
+  </svg>
+
+  <div class="footer-main">
+    <div class="footer-grid">
+      <div class="footer-brand">
+    <a href="index.html" class="logo">
+      <img src="Assets/logo_orange.webp" alt="" class="logo-img">
+    </a>
+        <p>Leading the way in sustainable waste management solutions. We transform waste into resources through innovation and environmental stewardship.</p>
+        <div class="footer-social-wrap">
+          <span class="footer-social-label">Follow Us</span>
+          <div class="footer-social">
+            <a href="404.html" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="404.html" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="404.html" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="404.html" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="404.html" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+      <div>
+        <h3 class="footer-col-title">Explore <span class="footer-toggle-icon"><i class="fas fa-chevron-down"></i></span></h3>
+        <ul class="footer-links">
+          <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+          <li><a href="services.html"><i class="fas fa-chevron-right"></i> Services</a></li>
+          <li><a href="blog.html"><i class="fas fa-chevron-right"></i> Blog</a></li>
+          <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+          <li><a href="404.html"><i class="fas fa-chevron-right"></i> FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer-col-title">Services <span class="footer-toggle-icon"><i class="fas fa-chevron-down"></i></span></h3>
+        <ul class="footer-links">
+          <li><a href="services.html"><i class="fas fa-chevron-right"></i> Residential</a></li>
+          <li><a href="services.html"><i class="fas fa-chevron-right"></i> Commercial</a></li>
+          <li><a href="services.html"><i class="fas fa-chevron-right"></i> Industrial</a></li>
+          <li><a href="services.html"><i class="fas fa-chevron-right"></i> Recycling</a></li>
+          <li><a href="services.html"><i class="fas fa-chevron-right"></i> E-Waste</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer-col-title">Get In Touch <span class="footer-toggle-icon"><i class="fas fa-chevron-down"></i></span></h3>
+        <ul class="footer-contact-list">
+          <li><i class="fas fa-map-marker-alt"></i> <span>Chinna Tirupati, salem 636455</span></li>
+          <li><i class="fas fa-phone"></i> <span>0427-222333</span></li>
+          <li><i class="fas fa-envelope"></i> <span>info@ecowaste.com</span></li>
+          <li><i class="fas fa-clock"></i> <span>Mon-Fri: 8:00 AM - 6:00 PM</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="footer-bottom-inner">
+      <p class="footer-credit">&copy; 2026 EcoWaste Management. All rights reserved. Made with <span>care</span> for the planet.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    var h = document.querySelector('.hamburger');
+    var m = document.querySelector('.mobile-menu');
+    var o = document.querySelector('.mobile-menu-overlay');
+    if (h && m) {
+      function t() {
+        h.classList.toggle('active');
+        m.classList.toggle('active');
+        if (o) o.classList.toggle('active');
+        document.body.style.overflow = m.classList.contains('active') ? 'hidden' : '';
+      }
+      h.addEventListener('click', t);
+      if (o) o.addEventListener('click', t);
+      document.querySelectorAll('.mobile-nav-link, .mobile-close').forEach(function(el) {
+        el.addEventListener('click', t);
+      });
+    }
+  });
+</script>
+<script src="js/shared.js"></script>
+<script src="js/about.js"></script>
+</body>
+</html>

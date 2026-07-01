@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Blog – EcoWaste Management</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/shared.css">
+  <link rel="stylesheet" href="css/blog.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="header-inner">
+        <a href="index.html" class="logo">
+          <img src="Assets/logo_orange.webp" alt="" class="logo-img">
+        </a>
+    <nav class="nav">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="services.html" class="nav-link">Services</a>
+      <a href="blog.html" class="nav-link active">Blog</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+    <div class="nav-buttons">
+      <a href="login.html" class="btn-login">Login</a>
+      <a href="signup.html" class="btn-signup">Sign Up</a>
+    </div>
+    <div class="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu-overlay"></div>
+<div class="mobile-menu">
+  <button class="mobile-close"><i class="fas fa-times"></i></button>
+  <a href="index.html" class="mobile-nav-link">Home</a>
+  <a href="about.html" class="mobile-nav-link">About</a>
+  <a href="services.html" class="mobile-nav-link">Services</a>
+  <a href="blog.html" class="mobile-nav-link">Blog</a>
+  <a href="contact.html" class="mobile-nav-link">Contact</a>
+  <div class="mobile-menu-buttons">
+    <a href="login.html" class="btn btn-primary">Login</a>
+    <a href="signup.html" class="btn btn-outline">Sign Up</a>
+  </div>
+</div>
+
+<main>
+
+  <section class="blog-page-hero">
+    <div class="blog-hero-mesh"></div>
+    <div class="blog-hero-overlay"></div>
+    <div class="blog-hero-content fade-in visible">
+      <h1>Our Blog</h1>
+      <p>Insights and stories about waste management</p>
+      <div class="blog-breadcrumb">
+       
+      </div>
+    </div>
+  </section>
+
+  <section class="featured-article section-padding">
+    <div class="container">
+      <div class="featured-card fade-in-scale visible">
+        <div class="featured-card-image"><img src="Assets/Waste.webp" alt="">
+          
+          <span class="featured-badge">Sustainability</span>
+        </div>
+        <div class="featured-card-body">
+          <div class="featured-meta">
+            <span><i class="fas fa-calendar-alt"></i> June 22, 2026</span>
+            <span><i class="fas fa-user"></i> Dr. Lisa Chang</span>
+            <span><i class="fas fa-clock"></i> 8 min read</span>
+          </div>
+          <h2>The Future of Zero Waste: How Cities Are Redefining Waste Management</h2>
+          <p>From circular economies to AI-powered sorting, explore the groundbreaking strategies that forward-thinking cities are using to achieve zero waste goals. This comprehensive feature examines real-world case studies from around the globe and offers actionable insights for communities of all sizes.</p>
+          <a href="404.html" class="btn btn-primary">Read More <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="article-grid-section section-padding">
+    <div class="container">
+      <div class="section-header fade-in visible">
+        <span class="section-tag">Latest Posts</span>
+        <h2>Explore Our <span>Articles</span></h2>
+        <p>Discover stories, guides, and news from our waste management experts.</p>
+      </div>
+      <div class="cat-filters fade-in visible">
+        <button class="cat-filter active" data-filter="all">All</button>
+        <button class="cat-filter" data-filter="sustainability">Sustainability</button>
+        <button class="cat-filter" data-filter="technology">Technology</button>
+        <button class="cat-filter" data-filter="community">Community</button>
+        <button class="cat-filter" data-filter="tips">Tips</button>
+        <button class="cat-filter" data-filter="news">News</button>
+      </div>
+      <div class="masonry-grid" id="articleGrid">
+        <article class="masonry-card fade-in-scale delay-1 visible" data-category="sustainability">
+          <div class="masonry-icon" style="background:linear-gradient(135deg,#ffb366,#ff6b00)">
+            <img src="Assets/Reduce waste.webp" alt="Reduce waste">
+            <span class="masonry-badge">Sustainability</span>
+          </div>
+          <div class="masonry-body">
+            <span class="masonry-date"><i class="fas fa-calendar-alt"></i> Jun 15, 2026</span>
+            <h3>10 Easy Ways to Reduce Household Waste This Year</h3>
+            <p>Simple swaps and habits that can dramatically cut your household waste output without sacrificing convenience.</p>
+            <div class="masonry-footer">
+              <span class="masonry-author"><i class="fas fa-user-circle"></i> Emma Green</span>
+              <a href="404.html" class="masonry-link">Read More <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </article>
+        <article class="masonry-card fade-in-scale delay-2 visible" data-category="technology">
+          <div class="masonry-icon" style="background:linear-gradient(135deg,#ff944d,#cc5500)">
+           <img src="Assets/AI-revolution___.webp" alt="">
+            <span class="masonry-badge">Technology</span>
+          </div>
+          <div class="masonry-body">
+            <span class="masonry-date"><i class="fas fa-calendar-alt"></i> Jun 8, 2026</span>
+            <h3>How AI Is Revolutionizing Waste Sorting and Recycling</h3>
+            <p>Discover how artificial intelligence and robotics are making recycling faster, cheaper, and more accurate than ever before.</p>
+            <div class="masonry-footer">
+              <span class="masonry-author"><i class="fas fa-user-circle"></i> Alex Rivera</span>
+              <a href="404.html" class="masonry-link">Read More <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </article>
+        <article class="masonry-card fade-in-scale delay-3 visible" data-category="community">
+          <div class="masonry-icon" style="background:linear-gradient(135deg,#ff8533,#ff5500)">
+            <img src="Assets/community.webp" alt="">
+            <span class="masonry-badge">Community</span>
+          </div>
+          <div class="masonry-body">
+            <span class="masonry-date"><i class="fas fa-calendar-alt"></i> Jun 1, 2026</span>
+            <h3>Community Composting Programs: A Guide for Neighborhoods</h3>
+            <p>Learn how to start and maintain a community composting program that turns organic waste into black gold.</p>
+            <div class="masonry-footer">
+              <span class="masonry-author"><i class="fas fa-user-circle"></i> Dr. Lisa Chang</span>
+              <a href="404.html" class="masonry-link">Read More <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </article>
+        <article class="masonry-card fade-in-scale delay-4 visible" data-category="tips">
+          <div class="masonry-icon" style="background:linear-gradient(135deg,#ffb366,#ff8533)">
+           <img src="Assets/Smart_recycle.webp" alt="">
+            <span class="masonry-badge">Tips</span>
+          </div>
+          <div class="masonry-body">
+            <span class="masonry-date"><i class="fas fa-calendar-alt"></i> May 25, 2026</span>
+            <h3>Smart Recycling: What Really Goes in Each Bin</h3>
+            <p>A practical guide to understanding recycling symbols, sorting rules, and common mistakes that contaminate materials.</p>
+            <div class="masonry-footer">
+              <span class="masonry-author"><i class="fas fa-user-circle"></i> Marcus Chen</span>
+              <a href="404.html" class="masonry-link">Read More <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </article>
+        <article class="masonry-card fade-in-scale delay-5 visible" data-category="news">
+          <div class="masonry-icon" style="background:linear-gradient(135deg,#ff944d,#ff5500)">
+            <img src="Assets/Greener.webp" alt="">
+            <span class="masonry-badge">News</span>
+          </div>
+          <div class="masonry-body">
+            <span class="masonry-date"><i class="fas fa-calendar-alt"></i> May 18, 2026</span>
+            <h3>EcoWaste Launches New Electric Fleet for Greener Collections</h3>
+            <p>Our new zero-emission collection vehicles will reduce carbon emissions by 60% across all routes starting next quarter.</p>
+            <div class="masonry-footer">
+              <span class="masonry-author"><i class="fas fa-user-circle"></i> Sarah Mitchell</span>
+              <a href="404.html" class="masonry-link">Read More <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </article>
+        <article class="masonry-card fade-in-scale delay-6 visible" data-category="technology">
+          <div class="masonry-icon" style="background:linear-gradient(135deg,#ff8533,#cc5500)">
+            <img src="Assets/foot_prit.webp" alt="">
+            <span class="masonry-badge">Technology</span>
+          </div>
+          <div class="masonry-body">
+            <span class="masonry-date"><i class="fas fa-calendar-alt"></i> May 10, 2026</span>
+            <h3>Route Optimization: How Smart Logistics Reduce Carbon Footprint</h3>
+            <p>See how AI-driven route planning is helping waste collection fleets cut fuel consumption, emissions, and costs.</p>
+            <div class="masonry-footer">
+              <span class="masonry-author"><i class="fas fa-user-circle"></i> James Rodriguez</span>
+              <a href="404.html" class="masonry-link">Read More <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="blog-tags-section section-padding">
+    <div class="container">
+      <div class="tags-column fade-in visible">
+        <span class="section-tag">Green Technology</span>
+        <h2>Eco-Tech <span>Innovations</span></h2>
+        <div class="popular-posts-grid">
+          <div class="popular-post-card">
+            <div class="popular-post-body">
+              <h3>Solar-Powered Waste Compactors</h3>
+              <p>Smart bins that use solar energy to compress waste, reducing collection trips by 80%.</p>
+            </div>
+          </div>
+          <div class="popular-post-card">
+            <div class="popular-post-body">
+              <h3>AI-Powered Sorting Robots</h3>
+              <p>Computer vision and robotics achieving 98% accuracy in material recovery facilities.</p>
+            </div>
+          </div>
+          <div class="popular-post-card">
+            <div class="popular-post-body">
+              <h3>Smart Fleet Management</h3>
+              <p>IoT-enabled route optimization cutting fuel consumption by 35% across collection fleets.</p>
+            </div>
+          </div>
+          <div class="popular-post-card">
+            <div class="popular-post-body">
+              <h3>Waste-to-Energy Systems</h3>
+              <p>Advanced thermal treatment converting non-recyclable waste into clean electricity.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="blog-subscribe section-padding">
+    <div class="container">
+      <div class="subscribe-split fade-in-scale visible">
+        <div class="subscribe-left">
+          <div class="subscribe-icon"><i class="fas fa-envelope-open-text"></i></div>
+          <h3>Stay in the Loop</h3>
+          <p>Get the latest articles, tips, and news delivered straight to your inbox every two weeks.</p>
+          <form class="subscribe-form" id="subscribeForm">
+            <div class="subscribe-input-group">
+              <input type="text" class="subscribe-input" placeholder="Your name" required>
+              <input type="email" class="subscribe-input" placeholder="Email address" required>
+              <button type="button" class="btn btn-primary" onclick="handleSubscribe()"><i class="fas fa-paper-plane"></i> Subscribe</button>
+            </div>
+            <div class="subscribe-msg" id="subscribeMsg"></div>
+          </form>
+        </div>
+        <div class="subscribe-right">
+          <div class="social-follow">
+            <h3>Follow Us</h3>
+            <p>Connect on social media for daily updates and eco tips.</p>
+            <div class="social-follow-links">
+              <a href="404.html" class="social-follow-link" style="--sc:var(--primary)"><i class="fab fa-facebook-f"></i><span>Facebook</span></a>
+              <a href="404.html" class="social-follow-link" style="--sc:var(--primary)"><i class="fab fa-twitter"></i><span>Twitter</span></a>
+              <a href="404.html" class="social-follow-link" style="--sc:var(--primary)"><i class="fab fa-instagram"></i><span>Instagram</span></a>
+              <a href="404.html" class="social-follow-link" style="--sc:var(--primary)"><i class="fab fa-linkedin-in"></i><span>LinkedIn</span></a>
+              <a href="404.html" class="social-follow-link" style="--sc:var(--primary)"><i class="fab fa-youtube"></i><span>YouTube</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <svg class="footer-wave" viewBox="0 0 1440 60" preserveAspectRatio="none">
+    <path class="wave-fill" d="M0,30 C360,60 720,0 1440,30 L1440,60 L0,60 Z"/>
+  </svg>
+
+  <div class="footer-main">
+    <div class="footer-grid">
+      <div class="footer-brand">
+    <a href="index.html" class="logo">
+      <img src="Assets/logo_orange.webp" alt="" class="logo-img">
+    </a>
+        <p>Leading the way in sustainable waste management solutions. We transform waste into resources through innovation and environmental stewardship.</p>
+        <div class="footer-social-wrap">
+          <span class="footer-social-label">Follow Us</span>
+          <div class="footer-social">
+            <a href="404.html" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="404.html" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="404.html" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="404.html" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="404.html" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+      <div>
+        <h3 class="footer-col-title">Explore <span class="footer-toggle-icon"><i class="fas fa-chevron-down"></i></span></h3>
+        <ul class="footer-links">
+          <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+          <li><a href="services.html"><i class="fas fa-chevron-right"></i> Services</a></li>
+          <li><a href="blog.html"><i class="fas fa-chevron-right"></i> Blog</a></li>
+          <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+          <li><a href="404.html"><i class="fas fa-chevron-right"></i> FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer-col-title">Services <span class="footer-toggle-icon"><i class="fas fa-chevron-down"></i></span></h3>
+        <ul class="footer-links">
+          <li><a href="services.html"><i class="fas fa-chevron-right"></i> Residential</a></li>
+          <li><a href="services.html"><i class="fas fa-chevron-right"></i> Commercial</a></li>
+          <li><a href="services.html"><i class="fas fa-chevron-right"></i> Industrial</a></li>
+          <li><a href="services.html"><i class="fas fa-chevron-right"></i> Recycling</a></li>
+          <li><a href="services.html"><i class="fas fa-chevron-right"></i> E-Waste</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer-col-title">Get In Touch <span class="footer-toggle-icon"><i class="fas fa-chevron-down"></i></span></h3>
+        <ul class="footer-contact-list">
+          <li><i class="fas fa-map-marker-alt"></i> <span>Chinna Tirupati, salem 636455</span></li>
+          <li><i class="fas fa-phone"></i> <span>0427-222333</span></li>
+          <li><i class="fas fa-envelope"></i> <span>info@ecowaste.com</span></li>
+          <li><i class="fas fa-clock"></i> <span>Mon-Fri: 8:00 AM - 6:00 PM</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="footer-bottom-inner">
+      <p class="footer-credit">&copy; 2026 EcoWaste Management. All rights reserved. Made with <span>care</span> for the planet.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    var h = document.querySelector('.hamburger');
+    var m = document.querySelector('.mobile-menu');
+    var o = document.querySelector('.mobile-menu-overlay');
+    if (h && m) {
+      function t() {
+        h.classList.toggle('active');
+        m.classList.toggle('active');
+        if (o) o.classList.toggle('active');
+        document.body.style.overflow = m.classList.contains('active') ? 'hidden' : '';
+      }
+      h.addEventListener('click', t);
+      if (o) o.addEventListener('click', t);
+      document.querySelectorAll('.mobile-nav-link, .mobile-close').forEach(function(el) {
+        el.addEventListener('click', t);
+      });
+    }
+  });
+</script>
+<script src="js/shared.js"></script>
+<script src="js/blog.js"></script>
+</body>
+</html>

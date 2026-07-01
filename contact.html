@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us – EcoWaste Management</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/shared.css">
+  <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="header-inner">
+        <a href="index.html" class="logo">
+          <img src="Assets/logo_orange.webp" alt="" class="logo-img">
+        </a>
+    <nav class="nav">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="services.html" class="nav-link">Services</a>
+      <a href="blog.html" class="nav-link">Blog</a>
+      <a href="contact.html" class="nav-link active">Contact</a>
+    </nav>
+    <div class="nav-buttons">
+      <a href="login.html" class="btn-login">Login</a>
+      <a href="signup.html" class="btn-signup">Sign Up</a>
+    </div>
+    <div class="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu-overlay"></div>
+<div class="mobile-menu">
+  <button class="mobile-close"><i class="fas fa-times"></i></button>
+  <a href="index.html" class="mobile-nav-link">Home</a>
+  <a href="about.html" class="mobile-nav-link">About</a>
+  <a href="services.html" class="mobile-nav-link">Services</a>
+  <a href="blog.html" class="mobile-nav-link">Blog</a>
+  <a href="contact.html" class="mobile-nav-link">Contact</a>
+  <div class="mobile-menu-buttons">
+    <a href="login.html" class="btn btn-primary">Login</a>
+    <a href="signup.html" class="btn btn-outline">Sign Up</a>
+  </div>
+</div>
+
+<main>
+
+  <section class="contact-page-hero">
+    <div class="contact-hero-mesh"></div>
+    <div class="contact-hero-overlay"></div>
+    <div class="contact-hero-content fade-in visible">
+      <h1>Get In Touch</h1>
+      <p>We're here to help with any questions, quotes, or support you need.</p>
+      <div class="contact-breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="sep"><i class="fas fa-chevron-right"></i></span>
+        <span class="current">Contact</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="info-cards-section section-padding">
+    <div class="container">
+      <div class="section-header fade-in visible">
+        <span class="section-tag">Contact Info</span>
+        <h2>Ways to Reach <span>Us</span></h2>
+        <p>Choose the most convenient way to connect with our team.</p>
+      </div>
+      <div class="info-cards-grid">
+        <div class="info-card-3d fade-in-scale delay-1 visible">
+          <div class="info-card-3d-inner">
+            <div class="info-card-3d-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <h3>Visit Us</h3>
+            <p>chinna Tirupati<br>salem 636455</p>
+            <span class="card-action"><i class="fas fa-compass"></i> Get Directions</span>
+          </div>
+        </div>
+        <div class="info-card-3d fade-in-scale delay-2 visible">
+          <div class="info-card-3d-inner">
+            <div class="info-card-3d-icon"><i class="fas fa-phone-alt"></i></div>
+            <h3>Call Us</h3>
+            <p>0427-222333<br>+1 (555) 987-6543</p>
+            <span class="card-action"><i class="fas fa-phone"></i> Call Now</span>
+          </div>
+        </div>
+        <div class="info-card-3d fade-in-scale delay-3 visible">
+          <div class="info-card-3d-inner">
+            <div class="info-card-3d-icon"><i class="fas fa-envelope"></i></div>
+            <h3>Email Us</h3>
+            <p>info@ecowaste.com<br>support@ecowaste.com</p>
+            <span class="card-action"><i class="fas fa-reply"></i> Send Email</span>
+          </div>
+        </div>
+        <div class="info-card-3d fade-in-scale delay-4 visible">
+          <div class="info-card-3d-inner">
+            <div class="info-card-3d-icon"><i class="fas fa-clock"></i></div>
+            <h3>Working Hours</h3>
+            <p>Mon – Fri: 8:00 AM – 6:00 PM<br>Sat: 9:00 AM – 1:00 PM</p>
+            <span class="card-action"><i class="fas fa-check-circle"></i> Available Now</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact-form-section section-padding">
+    <div class="container">
+      <div class="contact-split">
+        <div class="contact-form-wrapper fade-in-left visible">
+          <div class="section-header">
+            <span class="section-tag">Send a Message</span>
+            <h2>Drop Us a <span>Line</span></h2>
+            <p>Fill out the form and we'll respond within 24 hours.</p>
+          </div>
+          <form class="contact-form" id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="formName"><i class="fas fa-user"></i> Your Name</label>
+                <input type="text" id="formName" class="form-control" placeholder="John Doe" required>
+                <span class="form-error"></span>
+              </div>
+              <div class="form-group">
+                <label for="formEmail"><i class="fas fa-envelope"></i> Your Email</label>
+                <input type="email" id="formEmail" class="form-control" placeholder="john@example.com" required>
+                <span class="form-error"></span>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="formPhone"><i class="fas fa-phone"></i> Phone Number</label>
+                <input type="tel" id="formPhone" class="form-control" placeholder="+1 (555) 000-0000">
+                <span class="form-error"></span>
+              </div>
+              <div class="form-group">
+                <label for="formSubject"><i class="fas fa-tag"></i> Subject</label>
+                <select id="formSubject" class="form-control" required>
+                  <option value="">Select a subject</option>
+                  <option value="general">General Inquiry</option>
+                  <option value="quote">Request a Quote</option>
+                  <option value="service">Service Request</option>
+                  <option value="complaint">Report an Issue</option>
+                  <option value="partnership">Partnership Opportunity</option>
+                  <option value="other">Other</option>
+                </select>
+                <span class="form-error"></span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="formMessage"><i class="fas fa-comment"></i> Your Message</label>
+              <textarea id="formMessage" class="form-control" rows="6" placeholder="Tell us how we can help you..." required></textarea>
+              <span class="form-error"></span>
+            </div>
+            <div class="form-footer">
+              <button type="submit" class="btn btn-primary form-submit-btn">
+                <i class="fas fa-paper-plane"></i> <span>Send Message</span>
+              </button>
+              <div class="form-status" id="formStatus"></div>
+            </div>
+          </form>
+        </div>
+        <div class="contact-info-side fade-in-right visible">
+          <div class="contact-quick-card">
+            <h3><i class="fas fa-bolt"></i> Quick Contact</h3>
+            <div class="contact-quick-item">
+              <i class="fas fa-phone-alt"></i>
+              <div>
+                <strong>Call Us</strong>
+                <span>0427-222333</span>
+              </div>
+            </div>
+            <div class="contact-quick-item">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <strong>Email Us</strong>
+                <span>info@ecowaste.com</span>
+              </div>
+            </div>
+            <div class="contact-quick-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <strong>Visit Us</strong>
+                <span>chinna Tirupati, salem</span>
+              </div>
+            </div>
+            <div class="contact-quick-item">
+              <i class="fas fa-clock"></i>
+              <div>
+                <strong>Working Hours</strong>
+                <span>Mon-Fri: 8AM - 6PM</span>
+              </div>
+            </div>
+          </div>
+          <div class="contact-map-placeholder">
+            <div class="map-placeholder-box">
+              <img src="Assets/Head quarters.webp" alt="Head Quarter" style="width:100%;height:100%;object-fit:cover;border-radius:12px;">
+            </div>
+            <div style="padding:14px 18px;font-size:13px;color:var(--gray);">
+              <i class="fas fa-map-pin" style="color:var(--primary);margin-right:6px;"></i>
+               chinna Tirupati, salem 636455
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq-section section-padding">
+    <div class="container">
+      <div class="section-header fade-in visible">
+        <span class="section-tag">FAQ</span>
+        <h2>Frequently Asked <span>Questions</span></h2>
+        <p>Quick answers to common questions about contacting us.</p>
+      </div>
+      <div class="faq-list fade-in visible">
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>How quickly do you respond to inquiries?</span>
+            <i class="fas fa-chevron-down faq-icon"></i>
+          </button>
+          <div class="faq-answer">
+            <p>We respond to all inquiries within 24 hours during business days. For urgent matters, call our hotline for immediate assistance.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Do you provide free quotes for services?</span>
+            <i class="fas fa-chevron-down faq-icon"></i>
+          </button>
+          <div class="faq-answer">
+            <p>Yes! We offer free, no-obligation quotes for all our services. Fill out the form or call us for a customized quote.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>What areas do you currently service?</span>
+            <i class="fas fa-chevron-down faq-icon"></i>
+          </button>
+          <div class="faq-answer">
+             <p>We service the greater salem metropolitan area and surrounding counties. Contact us to check your specific location.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>How can I schedule a site visit or consultation?</span>
+            <i class="fas fa-chevron-down faq-icon"></i>
+          </button>
+          <div class="faq-answer">
+            <p>You can schedule a visit through the contact form, by phone, or by email. Our team will confirm within 24 hours.</p>
+          </div>
+        </div>
+      </div>
+      <div class="final-cta fade-in-scale visible">
+        <h3>We'd Love to Hear From You</h3>
+        <p>Call us directly and speak with a real person — no automated systems.</p>
+        <a href="tel:0427222333" class="final-cta-phone">
+          <i class="fas fa-phone-alt"></i> 0427-222333
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <svg class="footer-wave" viewBox="0 0 1440 60" preserveAspectRatio="none">
+    <path class="wave-fill" d="M0,30 C360,60 720,0 1440,30 L1440,60 L0,60 Z"/>
+  </svg>
+
+  <div class="footer-main">
+    <div class="footer-grid">
+      <div class="footer-brand">
+    <a href="index.html" class="logo">
+      <img src="Assets/logo_orange.webp" alt="" class="logo-img">
+    </a>
+        <p>Leading the way in sustainable waste management solutions. We transform waste into resources through innovation and environmental stewardship.</p>
+        <div class="footer-social-wrap">
+          <span class="footer-social-label">Follow Us</span>
+          <div class="footer-social">
+            <a href="404.html" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="404.html" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="404.html" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="404.html" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="404.html" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+      <div>
+        <h3 class="footer-col-title">Explore <span class="footer-toggle-icon"><i class="fas fa-chevron-down"></i></span></h3>
+        <ul class="footer-links">
+          <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+          <li><a href="services.html"><i class="fas fa-chevron-right"></i> Services</a></li>
+          <li><a href="blog.html"><i class="fas fa-chevron-right"></i> Blog</a></li>
+          <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+          <li><a href="404.html"><i class="fas fa-chevron-right"></i> FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer-col-title">Services <span class="footer-toggle-icon"><i class="fas fa-chevron-down"></i></span></h3>
+        <ul class="footer-links">
+          <li><a href="services.html"><i class="fas fa-chevron-right"></i> Residential</a></li>
+          <li><a href="services.html"><i class="fas fa-chevron-right"></i> Commercial</a></li>
+          <li><a href="services.html"><i class="fas fa-chevron-right"></i> Industrial</a></li>
+          <li><a href="services.html"><i class="fas fa-chevron-right"></i> Recycling</a></li>
+          <li><a href="services.html"><i class="fas fa-chevron-right"></i> E-Waste</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer-col-title">Get In Touch <span class="footer-toggle-icon"><i class="fas fa-chevron-down"></i></span></h3>
+        <ul class="footer-contact-list">
+          <li><i class="fas fa-map-marker-alt"></i> <span>Chinna Tirupati, salem 636455</span></li>
+          <li><i class="fas fa-phone"></i> <span>0427-222333</span></li>
+          <li><i class="fas fa-envelope"></i> <span>info@ecowaste.com</span></li>
+          <li><i class="fas fa-clock"></i> <span>Mon-Fri: 8:00 AM - 6:00 PM</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="footer-bottom-inner">
+      <p class="footer-credit">&copy; 2026 EcoWaste Management. All rights reserved. Made with <span>care</span> for the planet.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    var h = document.querySelector('.hamburger');
+    var m = document.querySelector('.mobile-menu');
+    var o = document.querySelector('.mobile-menu-overlay');
+    if (h && m) {
+      function t() {
+        h.classList.toggle('active');
+        m.classList.toggle('active');
+        if (o) o.classList.toggle('active');
+        document.body.style.overflow = m.classList.contains('active') ? 'hidden' : '';
+      }
+      h.addEventListener('click', t);
+      if (o) o.addEventListener('click', t);
+      document.querySelectorAll('.mobile-nav-link, .mobile-close').forEach(function(el) {
+        el.addEventListener('click', t);
+      });
+    }
+  });
+</script>
+<script src="js/shared.js"></script>
+<script src="js/contact.js"></script>
+</body>
+</html>
